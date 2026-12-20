@@ -1,40 +1,100 @@
+# MealExplorer
+
+MealExplorer is a Flutter mobile application for browsing food categories, discovering meals and exploring recipes using TheMealDB API.
+
+Developed as part of Laboratory Exercise 2 for the Mobile Information Systems course at FINKI.
+
+## Features
+
+- Browse food categories with images and descriptions.
+- Search categories by name.
+- Explore meals within a selected category.
+- Search meals by name within a category.
+- View preparation instructions and ingredients with measurements.
+- Watch recipe videos on YouTube when available.
+- Discover a randomly selected recipe.
+
 ## Screenshots
 
-### Categories and Category Search
+### Food Categories
 
-The home screen displays food categories with images, 
-names and short descriptions. Users can search for 
-categories by name.
+Browse available food categories or search for a specific category by name.
 
-| Food Categories | Category Search |
+| Home Screen | Category Search |
 | :---: | :---: |
-| <img src="screenshots/home_categories.webp" width="250"> | <img src="screenshots/Category%20Search.webp" width="250"> |
+| <img src="screenshots/home_categories.png" width="250"> | <img src="screenshots/Category%20Search.png" width="250"> |
 
-### Meals and Meal Search
+### Meals
 
-After selecting a category, users can browse meals 
-in a two-column grid and search for specific meals 
-within the selected category.
+Explore meals from the selected category in a grid layout and search for specific dishes.
 
 | Meals Grid | Meal Search |
 | :---: | :---: |
-| <img src="screenshots/Meals%20Grid.webp" width="250"> | <img src="screenshots/Meal%20Search.webp" width="250"> |
+| <img src="screenshots/Meals%20Grid.png" width="250"> | <img src="screenshots/Meal%20Search.png" width="250"> |
 
 ### Recipe Details
 
-Each recipe contains an image, preparation instructions,
-ingredients with measurements and a YouTube video link,
-when available.
+View recipe images, preparation instructions, ingredients, measurements and available YouTube videos.
 
 | Recipe Details | Ingredients and YouTube |
 | :---: | :---: |
-| <img src="screenshots/Recipe%20Details.webp" width="250"> | <img src="screenshots/Ingredients.webp" width="250"> |
+| <img src="screenshots/Recipe%20Details.png" width="250"> | <img src="screenshots/Ingredients.png" width="250"> |
 
 ### Random Recipe
 
-The Random Recipe button allows users to discover
-a randomly selected recipe and view its details.
+Discover a new recipe by selecting the Random Recipe button on the home screen.
 
 <p align="center">
-  <img src="screenshots/Random%20Recipe.webp" width="250">
+  <img src="screenshots/Random%20Recipe.png" width="250">
 </p>
+
+## Technologies
+
+- Flutter
+- Dart
+- TheMealDB API
+- HTTP
+- URL Launcher
+
+## Project Structure
+
+```text
+lib/
+├── models/
+│   ├── category_model.dart
+│   └── meal_model.dart
+├── screens/
+│   ├── home.dart
+│   ├── meals.dart
+│   └── details.dart
+├── services/
+│   └── api_service.dart
+├── widgets/
+│   ├── category_card.dart
+│   ├── category_list.dart
+│   ├── meal_card.dart
+│   ├── meal_grid.dart
+│   ├── detail_image.dart
+│   ├── detail_title.dart
+│   └── detail_data.dart
+└── main.dart
+```
+
+## Running the Application
+
+Install the required dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## API
+
+All food categories, recipes and images are provided by [TheMealDB](https://www.themealdb.com/).
+
