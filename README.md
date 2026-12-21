@@ -1,3 +1,4 @@
+
 # MealExplorer
 
 MealExplorer is a Flutter mobile application for browsing food categories, discovering meals and exploring recipes using TheMealDB API.
@@ -39,6 +40,14 @@ View recipe images, preparation instructions, ingredients, measurements and avai
 | Recipe Details | Ingredients and YouTube |
 | :---: | :---: |
 | <img src="screenshots/Recipe%20Details.png" width="250"> | <img src="screenshots/Ingredients.png" width="250"> |
+
+### YouTube Video
+
+Watch the recipe preparation video directly on YouTube.
+
+<p align="center">
+  <img src="screenshots/youtube.png" width="250">
+</p>
 
 ### Random Recipe
 
@@ -97,4 +106,3 @@ flutter run
 ## API
 
 All food categories, recipes and images are provided by [TheMealDB](https://www.themealdb.com/).
-
