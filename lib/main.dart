@@ -5,7 +5,6 @@ import 'package:lab2_231077/screens/meals.dart';
 import 'package:lab2_231077/screens/favorites.dart';
 import 'package:firebase_core/firebase_core.dart';
 
-import 'firebase_options.dart';
 import 'models/category_model.dart';
 import 'models/meal_model.dart';
 import 'services/notification_service.dart';
@@ -13,23 +12,17 @@ import 'services/notification_service.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
+  await Firebase.initializeApp();
 
   await NotificationService.initialize();
 
   await NotificationService.scheduleDailyNotification();
 
-  runApp(
-  const MyApp()
-  );
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp(
-  {super.key}
-  );
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
