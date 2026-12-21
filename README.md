@@ -1,71 +1,82 @@
+# 🍴 MealExplorer
 
-# MealExplorer
+Discover something delicious today!
 
-MealExplorer is a Flutter mobile application for browsing food categories, discovering meals and exploring recipes using TheMealDB API.
+MealExplorer is a Flutter app for exploring food categories, finding recipes, saving favorite meals and discovering new dishes through TheMealDB API.
 
-Developed as part of Laboratory Exercise 2 for the Mobile Information Systems course at FINKI.
+Built for the Mobile Information Systems course at FINKI — Lab 2 & Lab 3.
 
-## Features
+## What can you do?
 
-- Browse food categories with images and descriptions.
-- Search categories by name.
-- Explore meals within a selected category.
-- Search meals by name within a category.
-- View preparation instructions and ingredients with measurements.
-- Watch recipe videos on YouTube when available.
-- Discover a randomly selected recipe.
+- Browse food categories and search for meals.
+- Explore recipes, ingredients and cooking instructions.
+- Watch recipe videos on YouTube.
+- Discover a random recipe when you don't know what to cook.
+- Add and remove favorite meals.
+- Get a daily reminder to discover something new.
 
-## Screenshots
+## A look inside the app
 
-### Food Categories
+### Explore & Search
 
-Browse available food categories or search for a specific category by name.
-
-| Home Screen | Category Search |
+| Food Categories | Category Search |
 | :---: | :---: |
-| <img src="screenshots/home_categories.png" width="250"> | <img src="screenshots/Category%20Search.png" width="250"> |
+| <img src="screenshots/home_categories.png" width="230"> | <img src="screenshots/Category%20Search.png" width="230"> |
 
-### Meals
-
-Explore meals from the selected category in a grid layout and search for specific dishes.
-
-| Meals Grid | Meal Search |
+| Meals | Meal Search |
 | :---: | :---: |
-| <img src="screenshots/Meals%20Grid.png" width="250"> | <img src="screenshots/Meal%20Search.png" width="250"> |
+| <img src="screenshots/Meals%20Grid.png" width="230"> | <img src="screenshots/Meal%20Search.png" width="230"> |
 
-### Recipe Details
+### From ingredients to your plate
 
-View recipe images, preparation instructions, ingredients, measurements and available YouTube videos.
+Everything you need to prepare a meal, including ingredients, measurements, instructions and video recipes.
 
-| Recipe Details | Ingredients and YouTube |
-| :---: | :---: |
-| <img src="screenshots/Recipe%20Details.png" width="250"> | <img src="screenshots/Ingredients.png" width="250"> |
+| Recipe Details | Ingredients | YouTube |
+| :---: | :---: | :---: |
+| <img src="screenshots/Recipe%20Details.png" width="230"> | <img src="screenshots/Ingredients.png" width="230"> | <img src="screenshots/youtube.png" width="230"> |
 
-### YouTube Video
+### Something random
 
-Watch the recipe preparation video directly on YouTube.
+Not sure what to cook? Let MealExplorer pick a recipe for you.
 
 <p align="center">
-  <img src="screenshots/youtube.png" width="250">
+  <img src="screenshots/Random%20Recipe.png" width="230">
 </p>
 
-### Random Recipe
+### Your favorites ♡
 
-Discover a new recipe by selecting the Random Recipe button on the home screen.
+Tap the heart on any meal to add it to your favorites. All your selected meals are available on the Favorites screen, where you can also remove them.
 
-<p align="center">
-  <img src="screenshots/Random%20Recipe.png" width="250">
-</p>
+| Empty Favorites | Add a Favorite |
+| :---: | :---: |
+| <img src="screenshots/lab3_screenshots/empty_favourites.png" width="230"> | <img src="screenshots/lab3_screenshots/add%20favourites.png" width="230"> |
 
-## Technologies
+| My Favorites | Remove a Favorite |
+| :---: | :---: |
+| <img src="screenshots/lab3_screenshots/favourite%20meals.png" width="230"> | <img src="screenshots/lab3_screenshots/remove%20favourite.png" width="230"> |
 
-- Flutter
-- Dart
-- TheMealDB API
-- HTTP
-- URL Launcher
+### A little daily inspiration
 
-## Project Structure
+MealExplorer sends a daily local notification reminding you to open the app and discover a random recipe.
+
+| Daily Reminder | Notification Panel |
+| :---: | :---: |
+| <img src="screenshots/lab3_screenshots/daily%20notification.png" width="230"> | <img src="screenshots/lab3_screenshots/notification%20panel.png" width="230"> |
+
+## Built with
+
+| Technology | Purpose |
+| --- | --- |
+| Flutter & Dart | Mobile application |
+| TheMealDB API | Categories, meals and recipes |
+| HTTP | API requests |
+| URL Launcher | YouTube recipe videos |
+| Firebase Core | Firebase integration |
+| Firebase Messaging | Messaging configuration and permissions |
+| Flutter Local Notifications | Daily reminders |
+| Timezone | Notification scheduling |
+
+## Project structure
 
 ```text
 lib/
@@ -75,9 +86,12 @@ lib/
 ├── screens/
 │   ├── home.dart
 │   ├── meals.dart
-│   └── details.dart
+│   ├── details.dart
+│   └── favorites.dart
 ├── services/
-│   └── api_service.dart
+│   ├── api_service.dart
+│   ├── favorites_service.dart
+│   └── notification_service.dart
 ├── widgets/
 │   ├── category_card.dart
 │   ├── category_list.dart
@@ -86,23 +100,10 @@ lib/
 │   ├── detail_image.dart
 │   ├── detail_title.dart
 │   └── detail_data.dart
+├── firebase_options.dart
 └── main.dart
 ```
 
-## Running the Application
+---
 
-Install the required dependencies:
-
-```bash
-flutter pub get
-```
-
-Run the application:
-
-```bash
-flutter run
-```
-
-## API
-
-All food categories, recipes and images are provided by [TheMealDB](https://www.themealdb.com/).
+Mobile Information Systems · FINKI

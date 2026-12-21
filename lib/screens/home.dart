@@ -35,6 +35,16 @@ class _MyHomePageState extends State<MyHomePage> {
         backgroundColor: const Color(0xFFF9E58B),
         title: Text(widget.title),
         actions: [
+          IconButton(
+            icon: const Icon(
+              Icons.favorite,
+              color: Color(0xFFEE8252),
+            ),
+            tooltip: 'Favorites',
+            onPressed: () {
+              Navigator.pushNamed(context, "/favorites");
+            },
+          ),
           Padding(
             padding: const EdgeInsets.only(right: 12),
             child: TextButton(
