@@ -1,4 +1,4 @@
-# 🍴 MealExplorer
+#  MealExplorer
 
 Discover something delicious today!
 
@@ -37,13 +37,13 @@ Everything you need to prepare a meal, including ingredients, measurements, inst
 
 ### Something random
 
-Not sure what to cook? Let MealExplorer pick a recipe for you.
+Not sure what to cook? Tap the Random Recipe button on the Home screen and let MealExplorer pick a recipe for you.
 
-<p align="center">
-  <img src="screenshots/Random%20Recipe.png" width="230">
-</p>
+| Home Screen | Random Recipe |
+| :---: | :---: |
+| <img src="screenshots/home_categories.png" width="230"> | <img src="screenshots/Random%20Recipe.png" width="230"> |
 
-### Your favorites ♡
+### Your favorites 
 
 Tap the heart on any meal to add it to your favorites. All your selected meals are available on the Favorites screen, where you can also remove them.
 
@@ -100,9 +100,8 @@ lib/
 │   ├── detail_image.dart
 │   ├── detail_title.dart
 │   └── detail_data.dart
-├── firebase_options.dart
 └── main.dart
-```
+
 
 ---
 
